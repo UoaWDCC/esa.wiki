@@ -13,21 +13,17 @@ We make a new web app to handle member signups and event management in a central
 Our clients are the Co-Presidents of the Eastern Students Association [] & [].
 
 ## The Team
-**Project Manager**
+* **Project Manager**
+  * Charles Leng
 
-- Charles Leng
+* **Tech Lead**
+  * Owen Li
 
-**Tech Lead**
+* **Designer**
+  * what
 
-- Owen Li
-
-**Designer**
-
-- what
-
-**Devs**
-
-- what
-- the
-- sigma
-- what
+* **Devs**
+  * what
+  * the
+  * sigma
+  * what
