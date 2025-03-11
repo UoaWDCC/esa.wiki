@@ -1,4 +1,6 @@
-### How to collaborate on this project
+# How to collaborate on this project
+This page will go through some of the basic on how to collaborate on this project.
+
 ## Folder structure
 `./web` contains the frontend, while `./api` contains the backend. 
 
