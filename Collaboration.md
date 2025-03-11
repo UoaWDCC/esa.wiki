@@ -1,4 +1,4 @@
-
+How to collaborate on this project
 ## Folder structure
 `./web` contains the frontend, while `./api` contains the backend. 
 
