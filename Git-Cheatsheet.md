@@ -36,6 +36,6 @@ When you work on something:
 * Link your branch to the issue, and commit and push regularly in case your local copy is destroyed!
 * Once you're happy with your commits and you think your work is done, make a Pull Request.
 * Move your ticket/issue to "In Review" once it is in this stage.
-* Once the Pull Request is approved (by John or May), it is your responsibility as the author to Merge it with main.
+* Once the Pull Request is approved (by Owen or Charles), it is your responsibility as the author to Merge it with main.
     * Please delete your branch once it has merged with main successfully (the option should pop up after you click Merge).
     * Now your changes will be updated on the main branch! Good work!!
