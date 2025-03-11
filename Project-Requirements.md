@@ -27,4 +27,22 @@
 * **Past Event Success Showcase:**
     * Display photos, testimonials, and statistics from past events.
 
-## MVP (Minimum Viable Product)
+## Minimum Viable Product (MVP)
+* **Member Signup**
+* **Member Dashboard**
+* **Payments**
+* **Admin Control/Dashboard**
+  * Manage members
+  * Manage events
+  * Manage sponsors
+* **Events Page**
+  * ?Past events?
+* **Sponsors**
+  * Separate page or displayed at the bottom of the homepage
+* **Homepage**
+* **Contact Us**
+* **Meet the Execs Page**
+
+## Nice-to-Have Features (MLP)
+* **Apple Wallet Card**
+* **Analytics for Tracking Engagement**
