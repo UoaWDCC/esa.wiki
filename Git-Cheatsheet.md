@@ -39,3 +39,9 @@ When you work on something:
 * Once the Pull Request is approved (by Owen or Charles), it is your responsibility as the author to Merge it with main.
     * Please delete your branch once it has merged with main successfully (the option should pop up after you click Merge).
     * Now your changes will be updated on the main branch! Good work!!
+
+## Want some practice?
+Check out this interactive tool to learn how to use Git. Try some of the above Git commands and see what happens.
+
+[Learn mode](https://learngitbranching.js.org/)
+[Sandbox mode](https://learngitbranching.js.org/?NODEMO)
