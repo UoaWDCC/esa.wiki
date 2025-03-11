@@ -15,3 +15,8 @@ Here are some good tutorials and playlists to learn:
 
 ## Whats a pull request (PR)?
 To collaborate on this repo together as a team, we need to use pull requests to commit our individual changes into the main branch. After pushing your changes, you will see an option near the top of the screen to submit a pull request under the [Pull Requests tab](https://github.com/UoaWDCC/esa/pulls) in this GitHub. Fill this out accordingly and later on Charles or Owen will approve this PR where you will then be able to click the Merge button to merge it into the main branch. Just remember to delete your branch on GitHub after merging (with the same button that you used to merge). For more info, check out the [Git Cheetsheet](https://github.com/UoaWDCC/esa/wiki/Git-Cheatsheet).
+
+## Whats Git vs GitHub?
+Git is a tool that helps developers track changes in their code, making it easy to go back to previous versions, work on different features at the same time, and collaborate with others. It runs on **your computer** and keeps track of all changes made to files in a project.
+
+GitHub is an online platform that stores Git repositories in the cloud. It makes it easier for teams to collaborate by providing features like code sharing, issue tracking, and pull requests. While Git works offline on your computer, GitHub allows developers to store their work online and collaborate with others from anywhere.
