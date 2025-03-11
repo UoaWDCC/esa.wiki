@@ -1,5 +1,4 @@
-# Welcome to the esa wiki!
-This wiki serves as the central hub for all information related to the Eastern Students Association (ESA) web application project. Here, you'll find detailed documentation, project plans, technical specifications, and ongoing development updates. Use the navigation to find what you need and contribute as we build the ESA's web application.
+ Welcome to the esa wiki! This wiki serves as the central hub for all information related to the Eastern Students Association (ESA) web application project. Here, you'll find detailed documentation, project plans, technical specifications, etc. Use the navigation to find what you need and contribute as we build the ESA's web application.
 
 ## Project Description
 **Problem**
