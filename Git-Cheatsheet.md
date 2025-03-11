@@ -44,4 +44,5 @@ When you work on something:
 Check out this interactive tool to learn how to use Git. Try some of the above Git commands and see what happens.
 
 [Learn mode](https://learngitbranching.js.org/)
+
 [Sandbox mode](https://learngitbranching.js.org/?NODEMO)
