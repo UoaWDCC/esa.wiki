@@ -1,4 +1,3 @@
-# Project Requirements
 ## Core Features
 
 * **Membership Signup System:**
@@ -27,3 +26,5 @@
     * Automated email marketing.
 * **Past Event Success Showcase:**
     * Display photos, testimonials, and statistics from past events.
+
+## MVP (Minimum Viable Product)
