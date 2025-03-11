@@ -14,4 +14,4 @@ Here are some good tutorials and playlists to learn:
 * Git/GitHub
 
 ## Whats a pull request (PR)?
-To collaborate on this repo together as a team, we need to use pull requests to commit our individual changes into the main branch. After pushing your changes, you will see an option near the top of the screen to submit a pull request under the [Code tab](https://github.com/UoaWDCC/esa/) in this GitHub. Fill this out accordingly and later on Charles or Owen will approve this PR where you will then be able to click the Merge button to merge it into the main branch
+To collaborate on this repo together as a team, we need to use pull requests to commit our individual changes into the main branch. After pushing your changes, you will see an option near the top of the screen to submit a pull request under the [Code tab](https://github.com/UoaWDCC/esa/) in this GitHub. Fill this out accordingly and later on Charles or Owen will approve this PR where you will then be able to click the Merge button to merge it into the main branch.
