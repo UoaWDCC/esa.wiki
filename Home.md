@@ -10,7 +10,7 @@ The Eastern Students Association (ESA) at the University of Auckland seeks a web
 We make a new web app to handle member signups and event management in a centralised, efficient, and user-friendly manner. This web application will provide the ESA with the tools they need to manage their growing community and events effectively.
 
 ## Client
-Our clients are the Co-Presidents of the Eastern Students Association [] & [].
+Our clients are the Co-Presidents of the Eastern Students Association Maternus Kuang & WinLei Myo.
 
 ## The Team
 * **Project Manager:**
