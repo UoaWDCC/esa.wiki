@@ -28,20 +28,31 @@
     * Display photos, testimonials, and statistics from past events.
 
 ## Minimum Viable Product (MVP)
-* **Member Signup**
-* **Member Dashboard**
-* **Payments**
-* **Admin Control/Dashboard**
-  * Manage members
-  * Manage events
-  * Manage sponsors
-* **Events Page**
-  * ?Past events?
-* **Sponsors**
-  * Separate page or displayed at the bottom of the homepage
-* **Homepage**
-* **Contact Us**
-* **Meet the Execs Page**
+* **Member Signup:**
+    * Automated member registration form.
+    * QR code integration for easy access to the signup form.
+* **Member Dashboard:**
+    * Basic dashboard for members to view their membership status.
+* **Payments:**
+    * Integration of at least one online payment system.
+    * Automated payment confirmation for online payments.
+    * Functionality to handle bank transfers and cash payments (manual entry by admin).
+* **Admin Control/Dashboard:**
+    * Manage members: View, verify payments, manually add payments.
+    * Manage events: Create, edit, and view events.
+    * Manage sponsors: Add, edit, and view sponsors.
+* **Events Page:**
+    * Display upcoming events.
+    * Option to include past events.
+* **Sponsors:**
+    * Main sponsors section on the homepage.
+    * View more button to see all sponsors.
+* **Homepage:**
+    * Introduction to ESA, mission, and key offerings.
+* **Contact Us:**
+    * Contact information and inquiry form.
+* **Meet the Execs Page:**
+    * Information about the executive team.
 
 ## Nice-to-Have Features (MLP)
 * **Apple Wallet Card**
