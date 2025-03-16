@@ -9,7 +9,7 @@ Deliver a functional Minimum Viable Product (MVP) with fully integrated payment 
 ## Prioritized Features (MVP Focus)
 [MVP](https://github.com/UoaWDCC/esa/wiki/Project-Requirements)
 
-## Goals and Plan by Week
+## Goals and Plan by Week TODO
 
 **Weeks 1-3: Project Setup and Developer Onboarding**
 
