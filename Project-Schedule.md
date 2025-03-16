@@ -17,7 +17,6 @@ Deliver a functional Minimum Viable Product (MVP) with fully integrated payment 
     * Set up the development environment (Next.js, TypeScript, Tailwind CSS).
     * Establish project structure and version control (Git).
     * Developer onboarding: Provide resources and training for new developers to learn React, TypeScript, Tailwind, and Next.js.
-    * Design the database schema for member information.
     * Design the basic UI/UX for the member signup form.
     * Choose and configure a payment gateway (Stripe).
 * **Tasks:**
@@ -34,6 +33,7 @@ Deliver a functional Minimum Viable Product (MVP) with fully integrated payment 
     * Develop the member signup form (frontend).
     * Implement the backend logic for user registration and data storage.
     * Integrate QR code generation for the signup form.
+    * Design the database schema for member information.
 * **Tasks:**
     * Code the signup form using Next.js, TypeScript, and Tailwind.
     * Develop API routes for handling form submissions and storing data in the database.
