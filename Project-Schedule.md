@@ -7,20 +7,7 @@
 Deliver a functional Minimum Viable Product (MVP) with fully integrated payment processing by Week 12 (Semester 2), focusing on streamlined member signup and payment processing.
 
 ## Prioritized Features (MVP Focus)
-
-* **Member Signup:**
-    * Automated member registration form.
-    * QR code integration for easy access to the signup form.
-* **Payments:**
-    * Integration of at least one online payment system (Stripe is recommended, but consider handling manual bank transfers).
-    * Automated payment confirmation for online payments.
-    * Functionality to handle cash payments (manual entry by admin).
-* **Member Management (Basic):**
-    * Database to store member information.
-    * Admin panel with the ability to:
-        * View member list.
-        * Verify online payments.
-        * Manually mark bank transfer and cash payments as received.
+[MVP](https://github.com/UoaWDCC/esa/wiki/Project-Requirements)
 
 ## Goals and Plan by Week
 
