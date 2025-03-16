@@ -27,3 +27,9 @@ Our clients are the Co-Presidents of the Eastern Students Association **Maternus
   * the
   * sigma
   * what
+
+* **Project Exec:**
+  * Jos
+
+* **Tech Exec:**
+  * Anton
