@@ -13,23 +13,7 @@ We make a new web app to handle member signups and event management in a central
 Our clients are the Co-Presidents of the Eastern Students Association **Maternus Kuang** & **WinLei Myo**.
 
 ## The Team
-* **Project Manager:**
-  * Charles Leng
 
-* **Tech Lead:**
-  * Owen Li
-
-* **Designer:**
-  * what
-
-* **Devs:**
-  * what
-  * the
-  * sigma
-  * what
-
-* **Project Exec:**
-  * Jos
-
-* **Tech Exec:**
-  * Anton
+| Project Leadership | Designers & Developers |
+| ----------- | ----------- |
+| **Project Manager:** <br /> Charles Leng  <br /><br />  **Tech Lead:** <br /> Owen Li  <br /><br /> **Project Exec:** <br /> Jos Badenas <br /><br /> **Tech Exec:** <br /> Anton Garay | **Designer:** <br /> what <br /><br /> **Devs:** <br /> what <br /> the <br /> sigma <br /> w <br /> 3 <br /> r <br /> 8    |
