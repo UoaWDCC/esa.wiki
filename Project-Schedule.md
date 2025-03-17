@@ -7,9 +7,9 @@
 Deliver a functional Minimum Viable Product (MVP) with fully integrated payment processing by Week 12 (Semester 2), focusing on streamlined member signup and payment processing.
 
 ## Prioritized Features (MVP Focus)
-[MVP](https://github.com/UoaWDCC/esa/wiki/Project-Requirements)
+[MVP Here](https://github.com/UoaWDCC/esa/wiki/Project-Requirements)
 
-## Goals and Plan by Week TODO
+## Goals and Plan by Week
 
 ### Weeks 1-3: Project Setup
 
