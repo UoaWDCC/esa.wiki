@@ -1,1 +1,6 @@
-tecg stack
+* NextJS
+* ReactJS
+* Payload CMS
+* Tailwind
+* Typescript
+* MongoDB
