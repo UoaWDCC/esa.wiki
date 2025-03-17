@@ -1,10 +1,6 @@
 ![wdcc schedule](https://i.imgur.com/m9pxVoO.png)
 
-# Project Goals and Plan to Milestone 1
-
-## Overall Goal for Milestone 1
-
-Deliver a functional Minimum Viable Product (MVP) with fully integrated payment processing by Week 12 (Semester 2), focusing on streamlined member signup and payment processing.
+# Project Goals and Plan
 
 ## Prioritized Features (MVP Focus)
 [MVP Here](https://github.com/UoaWDCC/esa/wiki/Project-Requirements)
