@@ -41,6 +41,10 @@
 * Continue development on home page components
 * Complete Home page
 
+### Weeks 1-2 (Semester 2):
+
+* TODO
+
 
 ## Key Considerations
 
