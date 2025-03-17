@@ -21,4 +21,5 @@ Git is a tool that helps developers track changes in their code, making it easy 
 GitHub is an online platform that stores Git repositories in the cloud. It makes it easier for teams to collaborate by providing features like code sharing, issue tracking, and pull requests. While Git works offline on your computer, GitHub allows developers to store their work online and collaborate with others from anywhere.
 
 ## When are all the WDCC events?
+Here you go.
 ![poo](https://wdcc.co.nz/event-roadmap-s1-pixel-abbey.svg)
