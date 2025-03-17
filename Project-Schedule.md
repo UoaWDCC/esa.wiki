@@ -15,7 +15,7 @@
 * Provide resources and training for new developers to learn React, TypeScript, Tailwind, and Next.js.
 
 
-### Weeks 4-6: Development
+### Weeks 4-6: Development Kick-off
 
 * Developer onboarding
 * Design the basic UI/UX for the home & member signup form for mobile and desktop.
