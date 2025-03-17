@@ -21,7 +21,6 @@ Deliver a functional Minimum Viable Product (MVP) with fully integrated payment 
 
 ### Weeks 4-6: Development
 
-Goals:
 * Developer onboarding
 * Design the basic UI/UX for the home & member signup form for mobile and desktop.
 * Design the database schema for member & event information.
