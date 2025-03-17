@@ -9,7 +9,6 @@ If you're struggling with the workload or don't know what to do, please reach ou
 Here are some good tutorials and playlists to learn:
 * ReactJS (not React Native)
 * NextJS
-* Express
 * How to center a div? (CSS)
 * Git/GitHub
 
