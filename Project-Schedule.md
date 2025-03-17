@@ -11,80 +11,46 @@ Deliver a functional Minimum Viable Product (MVP) with fully integrated payment 
 
 ## Goals and Plan by Week TODO
 
-**Weeks 1-3: Project Setup and Developer Onboarding**
+### Weeks 1-3: Project Setup
 
-* **Goals:**
-    * Set up the development environment (Next.js, TypeScript, Tailwind CSS).
-    * Establish project structure and version control (Git).
-    * Developer onboarding: Provide resources and training for new developers to learn React, TypeScript, Tailwind, and Next.js.
-    * Design the basic UI/UX for the member signup form.
-    * Choose and configure a payment gateway (Stripe).
-* **Tasks:**
-    * Initialize Next.js project with TypeScript and Tailwind.
-    * Create Git repository and set up branching strategy.
-    * Provide learning materials and tutorials for new developers.
-    * Design database tables for members, payments, etc.
-    * Create a basic wireframe or mockup of the signup form.
-    * Set up a Stripe account (or chosen payment provider) and obtain API keys.
+* Set up the development environment (Next.js, TypeScript, Tailwind CSS).
+* Establish project structure and version control (Git).
+* Choose and configure a payment gateway (Stripe).
+* Provide resources and training for new developers to learn React, TypeScript, Tailwind, and Next.js.
 
-**Weeks 4-6: Member Signup Implementation**
 
-* **Goals:**
-    * Develop the member signup form (frontend).
-    * Implement the backend logic for user registration and data storage.
-    * Integrate QR code generation for the signup form.
-    * Design the database schema for member information.
-* **Tasks:**
-    * Code the signup form using Next.js, TypeScript, and Tailwind.
-    * Develop API routes for handling form submissions and storing data in the database.
-    * Implement QR code generation and link it to the signup form URL.
-    * Test the signup form functionality thoroughly.
+### Weeks 4-6: Development
 
-**Weeks 7-9: Payment Integration (Online and Manual)**
+Goals:
+* Developer onboarding
+* Design the basic UI/UX for the home & member signup form for mobile and desktop.
+* Design the database schema for member & event information.
+* Begin development on home page & components.
+* Develop the member signup form (frontend).
 
-* **Goals:**
-    * Integrate the Stripe payment gateway with the signup process.
-    * Develop the functionality to handle bank transfer payments.
-    * Implement the functionality to handle cash payments.
-* **Tasks:**
-    * Integrate Stripe with the signup form.
-    * Develop API routes for handling online payments and updating member status.
-    * Create a form for admins to manually enter bank transfer payment details.
-    * Create a form for admins to manually enter cash payment details.
-    * Test all payment methods thoroughly.
+### Weeks 7-9: Grind for Milestone 1
 
-**Weeks 10-12: Admin Panel and Final Payment Integration**
+* Implement admin management for events, members & sponsors with CMS.
+* Implement the backend for user registration (CRUD).
+* Design the basic UI/UX for the events & sponsor page(s) for mobile and desktop.
+* Develop events page(s) (frontend).
+* Begin implementation for Stripe Payment with signup process.
+* Develop the functionality to handle bank transfer payments.
+* Implement the functionality to handle cash payments.
+* Continue development on home page components
 
-* **Goals:**
-    * Develop the basic admin panel for member management.
-    * Implement payment verification and handling (online, bank transfer, and cash).
-    * Test the entire signup and payment flow.
-    * Finalize all payment processing functionality for Semester 2.
-* **Tasks:**
-    * Create the admin panel UI with member listing and payment verification features.
-    * Implement logic for verifying online payments automatically.
-    * Implement logic for admins to manually verify bank transfers and cash payments.
-    * Conduct comprehensive testing of the entire member signup and payment process.
-    * Ensure all payment features are functioning correctly by Week 12.
 
-**Week 12: Milestone 1 Delivery (Payment Deadline)**
+### Weeks 10-12: If Milestone 1 is delayed then keep grinding for Milestone 1
 
-* **Goals:**
-    * Finalize the MVP features.
-    * Perform final testing and bug fixes.
-    * Prepare a demonstration of the MVP for the client.
-    * Document the implemented features.
-* **Tasks:**
-    * Address any remaining bugs or issues.
-    * Ensure the application meets the defined requirements for Milestone 1.
-    * Prepare a presentation or demo to showcase the working MVP.
-    * Document the features and functionalities completed for Milestone 1.
+* Implement the backend for events and sponsors (CRUD).
+* Continue development on home page components
+* Complete Home page
+
 
 ## Key Considerations
 
 * **Developer Onboarding:** Allocate sufficient time for new developers to learn the required technologies.
-* **Payment Deadline:** Prioritize payment integration to ensure completion by Week 12.
+* **Payment Deadline:** Prioritise payment integration to ensure completion before Semester 2.
 * **Communication:** Maintain regular communication within the team and with project leads.
-* **Prioritization:** Focus on the MVP features first.
-* **Testing:** Implement thorough testing throughout the development process.
+* **Prioritisation:** Focus on the MVP features first.
 * **Client Feedback:** Be prepared to incorporate client feedback and make adjustments as needed.
