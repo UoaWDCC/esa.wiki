@@ -1,6 +1,6 @@
 ![wdcc schedule](https://i.imgur.com/m9pxVoO.png)
 
-# Project Goals and Plan to Milestone 1 (Week 12 - Semester 2 Payment Deadline)
+# Project Goals and Plan to Milestone 1
 
 ## Overall Goal for Milestone 1
 
