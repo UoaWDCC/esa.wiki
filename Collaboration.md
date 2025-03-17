@@ -7,6 +7,7 @@ This page will go through some of the basics of how to collaborate on this proje
 * **`./public`:** Stores static assets like images (accessible via `/`).
 * **`./styles`:** Stores global and component/page specific styles.
     * **`globals.css`:** Global styles (e.g., font imports, base styles).
+* **`./collections`:** Where PayloadCMS config is defined.
 
 ## Collaborative Development Workflow
 
@@ -27,12 +28,6 @@ This page will go through some of the basics of how to collaborate on this proje
     * **Reusable Components:** Design components for reusability across the application.
     * **Tailwind Configuration:** Modify `tailwind.config.js` for custom themes, plugins, and utility classes as needed.
 
-*  **API Route Development:**
-    * Create `.ts` files in `./pages/api` for new API routes.
-    * Use TypeScript for API route logic.
-    * Backend logic and database connections should be placed in the `./api` folder.
-    * Implement proper error handling and validation.
-
 *  **Code Reviews & Collaboration:**
     * **PR Reviews:** Provide constructive feedback on PRs. Focus on code quality, functionality, TypeScript types, and Tailwind usage.
     * **Communication:** Use the WDCC Discord for questions and updates (don't be afraid to spam us with a billion questions, we're all here to 
@@ -40,13 +35,9 @@ This page will go through some of the basics of how to collaborate on this proje
     * **Pair Programming (Optional):** Consider pair programming for complex features or bug fixes.
     * **Regular Meetings:** Attend scheduled meetings and contribute actively.
 
-*  **Testing & Debugging:**
-    * **Development Mode:** Test components and pages in development mode (Next.js hot reloading).
-    * **Debugging:** Use browser developer tools and console logs for debugging.
-
 *  **Environment Variables & Security:**
-    * **`.env.local`:** Use `.env.local` for local development environment variables.
-    * **Security:** Avoid committing sensitive information to the repository.
+    * **`.env`:** Use `.env` for local development environment variables.
+    * **Security:** DO NOT commit sensitive information to the repository.
     * **API Keys:** Store API keys and secrets securely.
 
 *  **Coding Standards:**
