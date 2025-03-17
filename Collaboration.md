@@ -24,9 +24,8 @@ This page will go through some of the basics of how to collaborate on this proje
         * Create a `.tsx` file (PascalCase) in `./components`.
         * Use component-specific props and interfaces.
     * **Page Creation:**
-        * Create a `.tsx` file (PascalCase) in `./pages` for new pages.
+        * Create a `.tsx` file (PascalCase) in `./app/(frontend)` for new pages.
     * **Reusable Components:** Design components for reusability across the application.
-    * **Tailwind Configuration:** Modify `tailwind.config.js` for custom themes, plugins, and utility classes as needed.
 
 *  **Code Reviews & Collaboration:**
     * **PR Reviews:** Provide constructive feedback on PRs. Focus on code quality, functionality, TypeScript types, and Tailwind usage.
