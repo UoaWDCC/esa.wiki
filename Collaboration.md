@@ -2,15 +2,11 @@ This page will go through some of the basics of how to collaborate on this proje
 
 ## Project Structure
 
-* **`./pages`:** Contains page components (Next.js routing).
+* **`./app/(frontend)`:** Contains page components (Next.js routing).
 * **`./components`:** Holds reusable UI components.
 * **`./public`:** Stores static assets like images (accessible via `/`).
 * **`./styles`:** Stores global and component/page specific styles.
-    * **`./styles/components`:** Component-specific styles (CSS modules or styled-components).
-    * **`./styles/pages`:** Page-specific styles (CSS modules or styled-components).
     * **`globals.css`:** Global styles (e.g., font imports, base styles).
-* **`./pages/api`:** Contains API routes (Next.js API routes).
-* **`./api`:** Contains backend logic and database connections.
 
 ## Collaborative Development Workflow
 
