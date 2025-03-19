@@ -2,7 +2,7 @@
 
 * **Membership Signup System:**
     * Member registration.
-    * Online payment integration (Stripe, PayPal, or direct bank transfer with automated confirmation).
+    * Online payment integration (Stripe/Windcave/other, or direct bank transfer with automated confirmation).
     * QR code integration for easy access to the signup form.
     * User dashboard for members to check membership status and update information.
     * Automated email confirmations upon signup/payment.
