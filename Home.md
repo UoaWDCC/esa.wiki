@@ -16,4 +16,4 @@ Our clients are the Co-Presidents of the Eastern Students Association **Maternus
 
 | Project Leadership | Designers & Developers |
 | ----------- | ----------- |
-| **Project Manager:** <br /> Charles Leng  <br /><br />  **Tech Lead:** <br /> Owen Li  <br /><br /> **Project Exec:** <br /> Jos Badenas <br /><br /> **Tech Exec:** <br /> Anton Garay | **Designer:** <br /> what <br /><br /> **Devs:** <br /> what <br /> the <br /> sigma <br /> w <br /> 3 <br /> r <br /> 8    |
+| **Project Manager:** <br /> Charles Leng  <br /><br />  **Tech Lead:** <br /> Owen Li  <br /><br /> **Project Exec:** <br /> Jos Badenas <br /><br /> **Tech Exec:** <br /> Anton Garay | **Designer:** <br /> Mikaela <br /><br /> **Devs:** <br /> Henry <br /> Yutaka <br /> Joseph <br /> Maternus <br /> Jey Cin <br /> Jedrex <br /> Daniel <br /> Kieran    |
