@@ -7,9 +7,9 @@ If you're struggling with the workload or don't know what to do, please reach ou
 
 ## IM LOST AF, where's a good place to learn?
 Here are some good tutorials and playlists to learn:
-* ReactJS (not React Native)
+* [ReactJS](https://www.youtube.com/watch?v=j942wKiXFu8&list=PL4cUxeGkcC9gZD-Tvwfod2gaISzfRiP9d) (not React Native)
 * NextJS
-* How to center a div? (CSS)
+* [How to center a div?](https://www.youtube.com/watch?v=wRNinF7YQqQ) (CSS)
 * Git/GitHub
 
 ## Whats a pull request (PR)?
