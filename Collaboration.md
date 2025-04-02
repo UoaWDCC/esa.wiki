@@ -1,13 +1,21 @@
 This page will go through some of the basics of how to collaborate on this project.
 
 ## Project Structure
-
-* **`./app/(frontend)`:** Contains page components (Next.js routing).
-* **`./components`:** Holds reusable UI components.
-* **`./public`:** Stores static assets like images (accessible via `/`).
-* **`./styles`:** Stores global and component/page specific styles.
-    * **`globals.css`:** Global styles (e.g., font imports, base styles).
-* **`./collections`:** Where PayloadCMS config is defined.
+.
+├── public/
+│   └── assets # For storing images, icons or other media used in the frontend.
+└── src/
+    ├── actions # Contains server actions used for interacting with Payload CMS
+    ├── app/
+    │   ├── (frontend) # The router. Contains pages. 
+    │   └── (payload) # Contains Payload specific routes
+    ├── collections # Contains Payload CMS collection definitions
+    ├── components # Houses global reuseable React components
+    ├── styles/
+    │   └── global.css # The global CSS file. Contains Tailwind configs as well
+    ├── types # Contains TypeScript types and interfaces.
+    ├── payload-types.ts # Auto-generated TypeScript types from defined Payload CMS schema. DO NOT CHANGE THIS FILE
+    └── payload.config.ts # The main Payload CMS config file
 
 ## Collaborative Development Workflow
 
