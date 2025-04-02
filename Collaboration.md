@@ -1,6 +1,8 @@
 This page will go through some of the basics of how to collaborate on this project.
 
 ## Project Structure
+
+```
 .
 ├── public/
 │   └── assets # For storing images, icons or other media used in the frontend.
@@ -16,6 +18,7 @@ This page will go through some of the basics of how to collaborate on this proje
     ├── types # Contains TypeScript types and interfaces.
     ├── payload-types.ts # Auto-generated TypeScript types from defined Payload CMS schema. DO NOT CHANGE THIS FILE
     └── payload.config.ts # The main Payload CMS config file
+```
 
 ## Collaborative Development Workflow
 
