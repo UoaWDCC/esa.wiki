@@ -1,4 +1,3 @@
-Ticket/issue template
 ### Description:
 description
 ### User Story:
