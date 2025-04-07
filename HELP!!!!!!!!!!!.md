@@ -9,6 +9,7 @@ If you're struggling with the workload or don't know what to do, please reach ou
 Here are some good tutorials and playlists to learn:
 * [ReactJS](https://www.youtube.com/watch?v=j942wKiXFu8&list=PL4cUxeGkcC9gZD-Tvwfod2gaISzfRiP9d) (not React Native)
 * [NextJS](https://www.youtube.com/watch?v=A63UxsQsEbU&list=PL4cUxeGkcC9g9gP2onazU5-2M-AzA8eBw)
+* [PayloadCMS](https://www.youtube.com/watch?v=0Pz9g654OIc)
 * [How to center a div?](https://www.youtube.com/watch?v=wRNinF7YQqQ) (CSS)
 * Git/GitHub
 
