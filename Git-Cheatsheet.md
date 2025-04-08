@@ -4,7 +4,8 @@
 -------------------------|--------------
 | I want to see what changes I have made | `git status` |
 | I want to go on a different branch | `git checkout [branch name]` (do not include the [ ]) |
-| I want to make a new branch from the current branch | `git checkout -b [new-branch-name]` |
+| I want to make a new branch and automatically check out to it | `git checkout -b [new-branch-name]` |
+| I want to only make a new branch | `git branch [branch name]` (do not include the [ ]) |
 | I want to see local branches (on my machine) | `git branch` |
 | I want to see remote branches (on GitHub) | `git branch -r` |
 | I want to add a file to staging | `git add [filename]` |
