@@ -15,7 +15,7 @@
 * Provide resources and training for new developers to learn React, TypeScript, Tailwind, and Next.js.
 
 
-### Weeks 5-7: Development Kick-off
+### Weeks 7-9: Development Kick-off
 
 * Developer onboarding
 * Design the basic UI/UX for the home & member signup form for mobile and desktop.
@@ -23,7 +23,7 @@
 * Begin development on home page & components.
 * Develop the member signup form (frontend).
 
-### Weeks 6-8: Grind for Milestone 1
+### Weeks 9-10: Grind for Milestone 1
 
 * Implement admin management for events, members & sponsors with CMS.
 * Implement the backend for user registration (CRUD).
@@ -35,7 +35,7 @@
 * Continue development on home page components
 
 
-### Weeks 9-11: If Milestone 1 is delayed then keep grinding for Milestone 1
+### Weeks 10-12: If Milestone 1 is delayed then keep grinding for Milestone 1
 
 * Implement the backend for events and sponsors (CRUD).
 * Continue development on home page components
