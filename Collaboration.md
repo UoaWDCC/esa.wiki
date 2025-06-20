@@ -31,13 +31,13 @@ This page will go through some of the basics of how to collaborate on this proje
 * **Creating Pull Requests (PRs)**:
     * **Description:** When creating PRs, please follow the format below:
         ```
- # Description
+        # Description
 
-*What the PR is about*
+        *What the PR is about*
 
-# How To Review
+        # How To Review
 
-*How someone reviewing your PR has to review it*
+        *How someone reviewing your PR has to review it*
         ```
     * **Reviewers:** Please assign Owen or Charles as the reviewer for your PRs
     * **Merging:** Before merging into `main`, please have your PR approved by either Owen or Charles
