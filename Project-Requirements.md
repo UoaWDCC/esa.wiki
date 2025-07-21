@@ -40,15 +40,17 @@
     * Manage members: View, verify payments, manually add payments.
     * Manage events: Create, edit, and view events. ✅
     * Manage sponsors: Add, edit, and view sponsors. ✅
-* **Events Page:**
-    * Display upcoming events with RSVP. ✅
-    * Display past events. ✅
-* **Sponsors:**
-    * Main sponsors section on the home page. ✅
+* **Events page:**
+    * Display more details about specific events, location, time, price, etc
+    * Display upcoming events with RSVP.
+    * Display past events.
+    * Display upcoming and past events with RSVP on homepage. ✅
+* **Sponsors page:**
     * View more button to see all sponsors on sponsors page.
-* **Homepage:**
+    * Main sponsors section on the home page. ✅
+* **Home page:**
     * Introduction to ESA, mission, and key offerings. ✅
-* **Contact Us:**
+* **Contact Us page:**
     * Contact information and inquiry form. ✅hmmmmmm
 * **Meet the Execs Page:**
     * Information about the executive team.
