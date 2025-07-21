@@ -44,7 +44,7 @@
     * Display upcoming events with RSVP. ✅
     * Display past events. ✅
 * **Sponsors:**
-    * Main sponsors section on the home page.
+    * Main sponsors section on the home page. ✅
     * View more button to see all sponsors on sponsors page.
 * **Homepage:**
     * Introduction to ESA, mission, and key offerings. ✅
