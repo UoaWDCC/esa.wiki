@@ -54,6 +54,8 @@
     * Contact information and inquiry form. ✅hmmmmmm
 * **Meet the Execs Page:**
     * Information about the executive team.
+* **News Page?:**
+* **Gallery Page?:**
 
 ## Nice-to-Have Features (MLP)
 * **Apple Wallet Card**
