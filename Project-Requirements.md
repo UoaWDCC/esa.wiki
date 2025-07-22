@@ -8,8 +8,8 @@
     * Automated email confirmations upon signup/payment. ✅
     * Digital membership card integration for Apple Wallet.
 * **Event Signup System:**
-    * Easy sign-up and payment for events.
-    * Upcoming events calendar with RSVP functionality.
+    * Easy sign-up and payment for events. ✅
+    * Upcoming events calendar with RSVP functionality. ✅
     * Detailed event information, expectations, and highlights of past successes.
 * **Website Content:**
     * **Home Page:** Introduction to ESA, its mission, and key offerings. ✅
@@ -54,8 +54,8 @@
     * Contact information and inquiry form. ✅hmmmmmm
 * **Meet the Execs Page:**
     * Information about the executive team.
-* **News Page?:**
 * **Gallery Page?:**
+    * Displays event pictures
 
 ## Nice-to-Have Features (MLP)
 * **Apple Wallet Card**
