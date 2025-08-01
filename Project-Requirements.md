@@ -54,9 +54,9 @@
     * Contact information and inquiry form. ✅hmmmmmm
 * **Meet the Execs Page:**
     * Information about the executive team.
-* **Gallery Page?:**
+* **Gallery Page:**
     * Displays event pictures
-* **Profile Page:**
+* **Profile Page?:**
     * User profile page for members to check membership status and update information.
 
 ## Nice-to-Have Features (MLP)
