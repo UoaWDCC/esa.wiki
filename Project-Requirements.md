@@ -56,6 +56,8 @@
     * Information about the executive team.
 * **Gallery Page?:**
     * Displays event pictures
+* **Profile Page:**
+    * User profile page for members to check membership status and update information.
 
 ## Nice-to-Have Features (MLP)
 * **Apple Wallet Card**
