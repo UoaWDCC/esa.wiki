@@ -41,9 +41,9 @@
     * Manage events: Create, edit, and view events. ✅
     * Manage sponsors: Add, edit, and view sponsors. ✅
 * **Events page:**
-    * Display more details about specific events, location, time, price, etc
-    * Display upcoming events with RSVP.
-    * Display past events.
+    * Display more details about specific events, location, time, price, etc ✅
+    * Display upcoming events with RSVP. ✅
+    * Display past events. ✅
     * Display upcoming and past events with RSVP on homepage. ✅
 * **Sponsors page:**
     * View more button to see all sponsors on sponsors page.
